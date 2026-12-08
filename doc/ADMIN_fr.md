@@ -35,4 +35,4 @@ Si vous avez une erreur lors du chargement de gros fichiers dans le forum, PHP p
 
 Dans `/etc/php/__PHP_VERSION__/fpm/pool.d/__ID__.conf`, vous pouvez décommenter (enlevez `;` au début de la ligne) et augmenter les valeurs de `upload_max_filesize` de `post_max_size` (les deux valeurs sont en octets).
 
-Rechargez PHP-FPM avec `sudo service php__PHPVERSION__-fpm reload`.
+Rechargez PHP-FPM avec `sudo service php__PHP_VERSION__-fpm reload`.
